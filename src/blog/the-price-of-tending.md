@@ -10,7 +10,7 @@ image: /img/uploads/haggling.jpeg
 
 There is no clean ledger for care. Nobody argues over a plumber's bill or a delivery fee, because jobs that leave behind a fixed pipe or a signed receipt are easy to measure. The moment a job crosses into tending, however, people start counting on their fingers. They watch the clock and measure the worth of an afternoon by how busy the hands appeared.
 
-This is a strange way to reckon the work. When you hire someone to keep watch, you are not paying for a stack of errands. You are trading hours. Because you have to be at an office or on a train, you ask another person to step into the life you left behind at the door. You book her so a room is not empty, and so a creature used to routine does not spend the day listening for footsteps that fail to come.
+This is a strange way to reckon the work. When you hire someone to keep watch, you are not paying for a stack of errands. You are trading hours. Because you have to be at an office or on a train, you ask another person to step into the life you left behind at the door. You book her so a room is not empty, and so a pet waiting by the door does not spend the day listening for footsteps that fail to come.
 
 In doing so, you take someone out of circulation. For the length of that promise, her afternoon belongs to your house alone. She cannot take another job. She cannot even sit in her own kitchen. Whether she spends the day lifting and cooking, or merely sitting in a straight-backed chair with a book while the house sleeps, you have bought her time.
 
